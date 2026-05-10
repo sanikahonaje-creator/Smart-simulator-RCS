@@ -1,0 +1,6 @@
+{
+  "name": "Smart Simulator",
+  "description": "A modern mobile simulator app featuring car controls, traffic lights, voice commands, and sensor simulations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
